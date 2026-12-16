@@ -96,6 +96,10 @@ Também são aceitas as variáveis de ambiente `FFMPEG_PATH`, `FONT_PATH` e `POR
 
 O template, formato e @ escolhidos valem para todo o lote. Textos aceitam até 90 caracteres e palavras de até 25 caracteres. A fonte se ajusta ao espaço reservado; a prévia é aproximada, e a quebra final usa a fonte instalada. Emojis dependem da cobertura da fonte e não são garantidos.
 
+### Exportar só um trecho
+
+O Frame Studio cria variações do arquivo inteiro; não seleciona os melhores momentos sozinho. Se você quer gerar versões de um trecho específico, corte-o no editor de sua preferência primeiro e carregue o recorte. Para conferir o enquadramento e a quebra do texto antes de gerar um lote, comece com uma variação e abra o MP4 exportado.
+
 ## Arquivos e privacidade
 
 - `data/` guarda a cópia do vídeo enviado e os resultados em subpastas por geração.
